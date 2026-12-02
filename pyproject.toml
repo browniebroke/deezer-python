@@ -97,6 +97,7 @@ lint.per-file-ignores."tests/**/*" = [
 lint.isort.known-first-party = [ "deezer" ]
 
 [tool.pyproject-fmt]
+keep_full_version = true
 max_supported_python = "3.15"
 
 [tool.pytest]
