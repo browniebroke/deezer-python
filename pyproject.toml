@@ -51,7 +51,7 @@ dev = [
   "pytest-cov>=7,<8",
   "pytest-mock>=3.6,<4",
   "pytest-vcr>=1,<2",
-  "ty==1.0.0",
+  "ty==1.1.0",
   "vcrpy>=9,<10",
 ]
 docs = [
